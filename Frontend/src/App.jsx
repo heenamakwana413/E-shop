@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
-import Layout from "./Layout/Layout.jsx";
+import Layout from "./Layout/Layout.JSX";
 import Login from "./pages/Login.jsx";
 import NoFound from "./pages/NoFound.jsx";
 import Shop from "./pages/Shop.jsx";
